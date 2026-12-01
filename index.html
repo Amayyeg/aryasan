@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AryaSan | Official Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="navbar-wrap">
+    <nav class="navbar glass">
+      <a href="#top" class="nav-brand">
+        <div class="nav-avatar">
+          <img id="nav-avatar-img" src="assets/avatar.jpg" alt="AryaSan">
+        </div>
+        <div class="nav-brand-text">
+          <span class="nav-name">AryaSan</span>
+          <span class="nav-status"><span class="pulse-dot"></span>YT &amp; KICK</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#socials">Socials</a>
+        <a href="#playlists">Playlists</a>
+        <button id="nav-share-btn" class="nav-share-btn" type="button">Share</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero-bento">
+      <div class="hero-intro glass">
+        <div class="eyebrow">WELCOME, CUTIES</div>
+        <h1 class="hero-title">Hi, I'm <span class="gradient-text">AryaSan</span></h1>
+        <div class="typing-row">
+          <span id="typing-text"></span><span class="cursor">|</span>
+        </div>
+        <p class="hero-bio" id="hero-bio"></p>
+        <div class="hero-actions">
+          <a id="cta-youtube" class="btn-primary btn-yt" href="#" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+          <a id="cta-kick" class="btn-primary btn-kick" href="#" target="_blank" rel="noopener noreferrer">Catch Me on Kick</a>
+        </div>
+      </div>
+
+      <div class="portrait-card glass">
+        <div class="portrait-frame">
+          <img id="hero-portrait-img" src="assets/hero.jpg" alt="AryaSan Portrait">
+        </div>
+        <div class="portrait-badge">
+          <span class="badge-handle">@Aryaa_San</span>
+          <span class="badge-tag">Variety Streamer</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="socials" class="section">
+      <div class="section-head">
+        <span class="section-eyebrow">CONNECT WITH ME</span>
+        <h2 class="section-title">Find Me Everywhere</h2>
+      </div>
+      <div class="socials-grid" id="socials-grid"></div>
+    </section>
+
+    <section id="playlists" class="section">
+      <div class="section-head section-head-row">
+        <div>
+          <span class="section-eyebrow">NICHE GAMES &amp; STREAMS</span>
+          <h2 class="section-title">Playlist Showcase</h2>
+        </div>
+        <div class="filter-tabs" role="tablist">
+          <button class="filter-btn active" data-filter="both" type="button">Both</button>
+          <button class="filter-btn" data-filter="youtube" type="button">YouTube</button>
+          <button class="filter-btn" data-filter="kick" type="button">Kick</button>
+        </div>
+      </div>
+
+      <div class="playlists-grid" id="playlists-grid"></div>
+
+      <div class="more-cta glass">
+        <div class="more-cta-glow" aria-hidden="true"></div>
+        <span class="more-eyebrow">DON'T MISS OUT, CUTIES</span>
+        <h3 class="more-title">AND MANY MORE ON MY CHANNEL — CHECK IT OUT!</h3>
+        <p class="more-sub">Full playthroughs, late-night streams, and chaotic highlights waiting for you.</p>
+        <div class="more-actions">
+          <a id="more-yt-link" class="btn-primary btn-yt" href="#" target="_blank" rel="noopener noreferrer">Explore YouTube Channel</a>
+          <a id="more-kick-link" class="btn-primary btn-kick" href="#" target="_blank" rel="noopener noreferrer">Visit Kick Channel</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="footer-year"></span> AryaSan &bull; Official Hub</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Link copied, Cutie!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
